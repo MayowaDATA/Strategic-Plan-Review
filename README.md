@@ -91,7 +91,7 @@ The database architecture was built in **MySQL** using a structured workflow:
 3.  **Expansion:** Roll out this SQL toolkit to the remaining 3 regional libraries in Q2 2026.
 
 ## 💻 How to Use
-1.  **Clone the Repo:** `git clone https://github.com/yourusername/Library-System-SQL-P3.git`
+1.  **Clone the Repo:** `git clone https://github.com/MayowaDATA/Strategic-Plan-Review.git`
 2.  **Import Database:** Import `Library_Project_Final_Backup.sql` into MySQL Workbench.
 3.  **Run Analysis:** Execute queries in `Library_Project_Queries.sql`.
 
